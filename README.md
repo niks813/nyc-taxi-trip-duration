@@ -26,7 +26,7 @@ The dataset contains pickup and drop-off timestamps, geographic coordinates, pas
 
 The raw dataset is not included in this repository.
 
-To run the notebook or training script, download the dataset from Kaggle and place NYC.csv inside the data/ directory.
+To run the notebook or training script, download the dataset from Kaggle and place NYC.csv inside the `data/` directory.
 
 ## Project Workflow
 
@@ -205,7 +205,7 @@ uv pip install --python .venv/Scripts/python.exe -r requirements.txt
 ```
 4. Download the Dataset
 
-Download NYC.csv from the Kaggle dataset linked above and place it inside the data/ directory.
+Download NYC.csv from the Kaggle dataset linked above and place it inside the `data/` directory.
 
 5. Run the Notebook
 
